@@ -6,7 +6,7 @@ First open the NSLS-II CHX beamline in SRW and select the "Open as a New Shadow 
 
 ![x](https://user-images.githubusercontent.com/6516910/230447706-cec2ce0d-37ba-4ad8-b6b7-07683f8e398d.png)
 
-Copy the simulations unique simulation ID from the URL, in this example "1VwFM7fj".
+Copy the simulation's unique simulation ID from the URL, in this example "1VwFM7fj".
 
 Then download the simulation as a zip file using the "Export as ZIP" from the cogwheel. Open the zip file and extract out the sirepo-data.json file.
 
@@ -14,9 +14,9 @@ Then on jupyter open the ```NSLS-II/sirepo-bluesky/sirepo_bluesky/tests/SIREPO_S
 
 ![x](https://user-images.githubusercontent.com/6516910/230448614-35eae100-9f80-456a-88a4-10ae42025a51.png)
 
-In that new folder, add the ```sirepo-data.json``` file which was extract from the simulation ZIP file.
+In that new folder, add the ```sirepo-data.json``` file which was extracted from the simulation ZIP file.
 
-Now you are ready to use that sim in your bluesky notebooks. Be sure to name the shadow_det values using the names of the beamline elements in that simulation. In this case, the elements available are S0, S1, S2, CRL1, CRL2, KLA, KL, and S3.
+Now you are ready to use that sim in your bluesky notebooks. Be sure to name the shadow_det values using the names of the beamline elements in that simulation. In this case, the elements available are S0, S1, S2, CRL1, CRL2, KLA, KL, and S3. Be sure to set the sim_id value to the new sim id (in this example, "1VwFM7fj").
 
 ```python
 %run -i ../../../examples/prepare_det_env.py
