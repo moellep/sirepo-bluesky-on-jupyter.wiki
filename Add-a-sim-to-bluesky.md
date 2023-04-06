@@ -16,7 +16,7 @@ Then on jupyter open the ```NSLS-II/sirepo-bluesky/sirepo_bluesky/tests/SIREPO_S
 
 In that new folder, add the ```sirepo-data.json``` file which was extracted from the simulation ZIP file.
 
-Now you are ready to use that sim in your bluesky notebooks. Be sure to name the shadow_det values using the names of the beamline elements in that simulation. In this case, the elements available are S0, S1, S2, CRL1, CRL2, KLA, KL, and S3. Be sure to set the sim_id value to the new sim id (in this example, "1VwFM7fj").
+Now you are ready to use that sim in your bluesky notebooks. Name the shadow_det values using the names of the beamline elements in that simulation. In this case, the elements available are S0, S1, S2, CRL1, CRL2, KLA, KL, and S3. Be sure to set the sim_id value to the new sim id (in this example, "1VwFM7fj").
 
 ```python
 %run -i ../../../examples/prepare_det_env.py
